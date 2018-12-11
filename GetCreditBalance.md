@@ -9,6 +9,7 @@ Retrieve reseller credit balance.
 |action|GetCreditBalance|Your action|String|
 
 ### Sample Code
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/getCreditBalance.php)
 
 ### Success
 ```
