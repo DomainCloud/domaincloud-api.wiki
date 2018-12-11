@@ -9,6 +9,7 @@ Retrieve reseller TLD pricing.
 |action|GetTLDPricing|Your action|String|
 
 ### Sample Code
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/getTldPricing.php)
 
 ### Success
 ```
