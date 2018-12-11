@@ -6,8 +6,12 @@ Request EPP Code for a transfer out.
 |--- |--- |--- |--- |
 |auth_email||Your registered email address|String|
 |token||Api key provided by us after you complete the registration|String|
-|sld|yourdomain|The portion of a domain name that comes before the dot|String|
-|tld|id|The portion of a domain name that comes after the dot|String|
+|action|GetEPPCode|Your action|String|
+|sld|eg. `yourdomain`|The portion of a domain name that comes before the dot|String|
+|tld|eg. `id`|The portion of a domain name that comes after the dot|String|
+
+### Sample Code
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/getEppCode.php)
 
 ### Success
 ```
