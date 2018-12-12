@@ -16,7 +16,7 @@ Return the DNS Records
 ```
 {
    "recid":"45585",
-   "hostname":"sio.my.id",
+   "hostname":"yourdomain.id",
    "type":"NS",
    "ttl":"21600",
    "address":"ns1.domaincloud.id",
@@ -24,7 +24,7 @@ Return the DNS Records
 },
 {
    "recid":"45587",
-   "hostname":"sio.my.id",
+   "hostname":"yourdomain.id",
    "type":"NS",
    "ttl":"21600",
    "address":"ns2.domaincloud.id",
