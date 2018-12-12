@@ -6,7 +6,7 @@ Submitted changes to DNS Host Records information
 |--- |--- |--- |--- |
 |auth_email||Your registered email address|String|
 |token||Api key provided by us after you complete the registration|String|
-|dnsaction|SaveRecord|Your action|String|
+|dnsaction|SaveRecords|Your action|String|
 |domain|eg. `yourdomain.id`|Name of the domain|String|
 |dnsrecid||DNS Record ID you want to modify|Array|
 |dnsrecordhost||DNS Record Host you want to modify|Array|
