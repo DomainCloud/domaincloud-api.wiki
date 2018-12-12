@@ -9,7 +9,7 @@ Child nameserver modification
 |action|ModifyNameserver|Your action|String|
 |sld|eg. `yourdomain`|The portion of a domain name that comes before the dot|String|
 |tld|eg. `id`|The portion of a domain name that comes after the dot|String|
-|nameserver|eg. `ns1.yourdomain.id`|Custom nameservers|String|
+|nameserver|eg. `ns1.yourdomain.id`|Nameserver|String|
 |currentipaddress||Current IP Address|String|
 |newipaddress||New IP Address you want to modify|String|
 
