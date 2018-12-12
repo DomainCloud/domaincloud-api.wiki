@@ -6,7 +6,7 @@ Registration of a new domain
 |--- |--- |--- |--- |
 |auth_email||Your registered email address|String|
 |token||Api key provided by us after you complete the registration|String|
-|action|GetContactDetails|Your action|String|
+|action|RegisterDomain|Your action|String|
 |sld|eg. `yourdomain`|The portion of a domain name that comes before the dot|String|
 |tld|eg. `id`|The portion of a domain name that comes after the dot|String|
 |domaintype|register||String|
