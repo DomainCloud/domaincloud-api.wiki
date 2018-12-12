@@ -10,7 +10,7 @@ Return the Domain Forwarding Records
 |domain|eg. `yourdomain.id`|Name of the domain|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/getrecords.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/getRecords.php)
 
 ### Success
 ```
