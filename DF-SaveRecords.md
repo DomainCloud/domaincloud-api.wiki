@@ -13,7 +13,7 @@ Submitted changes to DF Records information
 |type|eg. `301`|Fill with `301` for Permanent(301) and `302` for Temporary(302)|Array|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/saveRecords.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/saveRecords.php)
 
 ### Success
 ```
