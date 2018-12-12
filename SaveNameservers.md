@@ -16,7 +16,7 @@ Change a domains nameservers
 |ns5|eg. `""`|Fifth Nameserver|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/saveNameserver.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/saveNameServer.php)
 
 ### Success
 ```
