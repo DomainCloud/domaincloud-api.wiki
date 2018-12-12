@@ -10,7 +10,7 @@ Return the DNS Records
 |domain|eg. `yourdomain.id`|Name of the domain|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/getrecords.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/getRecords.php)
 
 ### Success
 ```
