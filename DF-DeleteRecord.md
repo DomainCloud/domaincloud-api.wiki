@@ -11,7 +11,7 @@ Delete DF Record
 |delid||DF Record ID you want to delete|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/deleterecord.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/deleteRecord.php)
 
 ### Success
 ```
