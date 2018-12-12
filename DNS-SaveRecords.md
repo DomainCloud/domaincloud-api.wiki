@@ -13,7 +13,6 @@ Submitted changes to DNS Host Records information
 |dnsrecordtype||DNS Record Type you want to modify|Array|
 |dnsrecordaddress||DNS Record Address you want to modify|Array|
 |dnsrecordttl||DNS Record TTL you want to modify|Array|
-|dnsrecordpriority||DNS Record Priority you want to modify|Array|
 
 ### Sample Code
 [Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/saverecord.php)
