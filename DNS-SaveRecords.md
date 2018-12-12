@@ -15,7 +15,7 @@ Submitted changes to DNS Host Records information
 |dnsrecordttl||DNS Record TTL you want to modify|Array|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/saverecord.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DNS/saveRecords.php)
 
 ### Success
 ```
