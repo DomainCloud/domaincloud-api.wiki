@@ -14,7 +14,7 @@ Add DF Record
 |option|eg. `1`|Redirect option. `1` for Only redirect with www, `2` for Redirect with or without www, and `3` for Do no redirect www|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/addrecord.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/addRecord.php)
 
 ### Success
 ```
