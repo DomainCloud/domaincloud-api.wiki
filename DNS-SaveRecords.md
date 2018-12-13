@@ -20,6 +20,6 @@ Submitted changes to DNS Host Records information
 ### Success
 ```
 {
-   "status":"Command completed successfully.",
+   "status":"Command completed successfully."
 }
 ```
