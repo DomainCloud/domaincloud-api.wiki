@@ -18,6 +18,6 @@ Renew a new domain
 ### Success
 ```
 {
-   "status": Command completed successfully.
+   "status": "Command completed successfully."
 }
 ```
