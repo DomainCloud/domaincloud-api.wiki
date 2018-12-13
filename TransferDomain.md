@@ -54,6 +54,6 @@ Transfer a domain
 ### Success
 ```
 {
-   "status": Command completed successfully.
+   "status": "Command completed successfully."
 }
 ```
