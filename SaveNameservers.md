@@ -21,6 +21,6 @@ Change a domains nameservers
 ### Success
 ```
 {
-   "status":"Command completed successfully.",
+   "status":"Command completed successfully."
 }
 ```
