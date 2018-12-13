@@ -16,6 +16,6 @@ Delete DNS Host Record
 ### Success
 ```
 {
-   "status":"Command completed successfully.",
+   "status":"Command completed successfully."
 }
 ```
