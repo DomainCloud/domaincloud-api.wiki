@@ -19,6 +19,6 @@ Child nameserver modification
 ### Success
 ```
 {
-   "status":"Command completed successfully.",
+   "status":"Command completed successfully."
 }
 ```
