@@ -17,6 +17,6 @@ Child nameserver deletion
 ### Success
 ```
 {
-   "status":"Command completed successfully.",
+   "status":"Command completed successfully."
 }
 ```
