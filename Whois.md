@@ -11,7 +11,7 @@ Retrieve WHOIS Information
 |tld|eg. `id`|The portion of a domain name that comes after the dot|String|
 
 ### Sample Code
-[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/DF/Whois.php)
+[Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/whois.php)
 
 ### Success (Domain Available)
 ```
