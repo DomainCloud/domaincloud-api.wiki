@@ -1,17 +1,19 @@
 ### Description
 Child nameserver modification	
 
+### URI
+/nameserver/modify	
+
+### Method
+POST
+
 ### Parameters
 |Parameter|Value|Description|Data Type|
 |--- |--- |--- |--- |
-|auth_email||Your registered email address|String|
-|token||Api key provided by us after you complete the registration|String|
-|action|ModifyNameserver|Your action|String|
-|sld|eg. `yourdomain`|The portion of a domain name that comes before the dot|String|
-|tld|eg. `id`|The portion of a domain name that comes after the dot|String|
+|domainname|eg. `yourdomain.id`|Domain name|String|
 |nameserver|eg. `ns1.yourdomain.id`|Nameserver|String|
-|currentipaddress||Current IP Address|String|
 |newipaddress||New IP Address you want to modify|String|
+|currentipaddress||Current IP Address|String|
 
 ### Sample Code
 [Link](https://github.com/DomainCloud/domaincloud-api/blob/master/Domain/modifyNameServer.php)
@@ -19,6 +21,17 @@ Child nameserver modification
 ### Success
 ```
 {
-   "status":"Command completed successfully."
+   "code":200,
+   "status":"success",
+   "message":"Command completed successfully"
+}
+```
+
+### Error
+```
+{
+   "code":201,
+   "status":"error",
+   "message": (reason of error)
 }
 ```
