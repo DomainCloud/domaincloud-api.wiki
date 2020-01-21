@@ -21,17 +21,6 @@ POST
 ### Success
 ```
 {
-   "code":200,
-   "status":"success",
-   "message":"Command completed successfully"
-}
-```
-
-### Error
-```
-{
-   "code":201,
-   "status":"error",
-   "message": (reason of error)
+   "status":"Command completed successfully."
 }
 ```
